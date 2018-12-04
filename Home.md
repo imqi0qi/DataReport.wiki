@@ -1,4 +1,4 @@
-DataReport
+![logo](./img/logo.png)
 
 > This is a report tool. You can generate a visual report by configuring SQL and send a report to the mail.
 
