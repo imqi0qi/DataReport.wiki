@@ -8,3 +8,9 @@ gunicorn -w 2 -b 127.0.0.1:5000 run:app
 
 # Preview
 ![index](./img/index.png)
+
+![schedule_list](./img/schedule_config.png)
+
+![report_config](./img/mail_config.png)
+
+![report_preview](./img/reporter_preview.png)
