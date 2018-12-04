@@ -1,1 +1,9 @@
-Welcome to the DataReport wiki!
+DataReport
+
+> This is a report tool. You can generate a visual report by configuring SQL and send a report to the mail.
+
+# Getting Started
+
+gunicorn -w 2 -b 127.0.0.1:5000 run:app
+
+# Preview
